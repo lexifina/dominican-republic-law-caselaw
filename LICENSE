@@ -1,0 +1,9 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the Tribunal Constitucional and the Tribunal Superior Electoral of the Dominican Republic, taken from the source named in each file and commit (`Source:`, `Source-copy:`). Dominican copyright law (Ley núm. 65-00 sobre Derecho de Autor) does not protect official texts of a legislative, administrative or judicial nature. The courts publish their sentencias for anyone to read free of charge.
+
+Sources and their terms:
+- Tribunal Constitucional, sentencias (tc.gob.do; files on tribunalsitestorage.blob.core.windows.net): official judicial texts, published free of charge. Copies read from Common Crawl (https://commoncrawl.org/terms-of-use) and the Internet Archive (https://archive.org/about/terms.php) are named in each record.
+- Tribunal Superior Electoral sentencias: text from the open Hugging Face dataset compatible/Sentencias_TSE (https://huggingface.co/datasets/compatible/Sentencias_TSE; no licence stated by its publisher), made from the Tribunal's certified copies; the decisions themselves are official judicial texts.
+
+Lexifina publishes them unchanged, for free, non-commercial public access, with the source named, and leaves out protected matters (see README).

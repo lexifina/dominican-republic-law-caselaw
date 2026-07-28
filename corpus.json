@@ -1,0 +1,11 @@
+{
+  "path": "dominican-republic/national/caselaw",
+  "name": "Dominican Republic: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "do/national/caselaw",
+  "coverage": "1,320 decisions of the Tribunal Constitucional and the Tribunal Superior Electoral, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
